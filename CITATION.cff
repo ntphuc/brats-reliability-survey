@@ -3,6 +3,8 @@ message: "If you use this code or data, please cite the paper and the Zenodo DOI
 title: "Reliability of brain tumour segmentation in MRI: survey corpus and benchmark"
 type: software
 license: MIT
+doi: "10.5281/zenodo.24622428"
+repository-code: "https://github.com/ntphuc/brats-reliability-survey"
 version: "1.0.0"
 date-released: "2026-11-28"
 authors:

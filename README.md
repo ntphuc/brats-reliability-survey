@@ -1,5 +1,7 @@
 # Reliability of brain tumour segmentation in MRI: survey corpus and benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24622428.svg)](https://doi.org/10.5281/zenodo.24622428)
+
 Code and data for the paper:
 
 > Nguyen Thien Phuc, Phan Nguyen Vu, Nguyen Van Vinh, Nguyen Quang Duy, Kiet Van Nguyen, Ha Minh Tan.
