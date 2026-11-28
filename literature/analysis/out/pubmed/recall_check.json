@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-26",
+  "pubmed_records": 3504,
+  "pubmed_records_matching_included_studies": 141,
+  "matching_method": "DOI or normalised title against extraction_auto.csv (577 included records)",
+  "pubmed_only_passing_automatic_screen": 9,
+  "manual_screen_of_the_9": {
+    "43078198": "include: brain-tumour segmentation with uncertainty-guided multi-task learning",
+    "43073764": "include: missing-modality brain-tumour segmentation",
+    "43072287": "include: multi-centre robustness/domain-shift validation of meningioma segmentation",
+    "42309142": "unclear: deep-ensemble uncertainty for radiotherapy tumour segmentation; tumour site not stated in abstract",
+    "43037703": "exclude: MGMT classification, segmentation not central",
+    "42938915": "exclude: RANO response assessment pipeline, segmentation not the evaluated task",
+    "42006773": "exclude: generic multimodal representation learning, not brain-tumour specific",
+    "37781685": "exclude: generic multi-annotator segmentation, not brain-tumour specific",
+    "37333894": "exclude: organs-at-risk segmentation, not tumour"
+  },
+  "eligible_after_manual_screen": "3 (4 if the unclear study is counted)",
+  "estimated_recall": "141/144 = 0.979 (141/145 = 0.972)",
+  "automatic_screen_false_positives_among_9": "5 of 9 (6 if the unclear study is excluded)"
+}

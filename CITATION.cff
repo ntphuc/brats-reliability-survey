@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the Zenodo DOI of the release."
+title: "Reliability of brain tumour segmentation in MRI: survey corpus and benchmark"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Thien Phuc"
+    orcid: "https://orcid.org/0009-0001-5608-3760"
+    affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City, Vietnam"
+  - family-names: "Phan"
+    given-names: "Nguyen Vu"
+    affiliation: "FPT University, Quy Nhon, Vietnam"
+  - family-names: "Nguyen"
+    given-names: "Van Vinh"
+    affiliation: "FPT University, Quy Nhon, Vietnam"
+  - family-names: "Nguyen"
+    given-names: "Quang Duy"
+    affiliation: "FPT University, Quy Nhon, Vietnam"
+  - family-names: "Nguyen"
+    given-names: "Kiet Van"
+    orcid: "https://orcid.org/0000-0002-8456-2742"
+    affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City, Vietnam"
+  - family-names: "Ha"
+    given-names: "Minh Tan"
+    orcid: "https://orcid.org/0009-0002-7490-3926"
+    affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City, Vietnam"
+keywords:
+  - uncertainty quantification
+  - calibration
+  - distribution shift
+  - conformal prediction
+  - brain tumour segmentation
+  - systematic review

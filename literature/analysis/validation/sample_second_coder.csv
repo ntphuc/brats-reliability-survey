@@ -1,0 +1,109 @@
+id,families,reliability_focus,title_only,note
+2026_Sun_Structure-Aware-Attention,E1,no,no,Few-shot cross-modality seg using large vision model features; FSS not UDA/DG
+2025_Wang_Hypergraph-Tversky-Aware,A6,yes,no,Incremental learning network for segmentation with missing modalities
+2023_Wang_Improving-brain-tumor,A7,no,no,Anatomical prior-informed masking for MAE pre-training; prior guides pre-training not output
+2026_Cao_Research-Brain-Tumor,E1;E3,no,no,BiomedCLIP vision-language pre-trained model with text prompts
+2025_Yan_Adaptive-Fusion-Edge,A6,yes,no,Masked attention fusion consistent under missing modalities
+2026_Sadique_CarveMix-Addressing-Rare,I6,no,no,Lesion-aware morphological post-processing to suppress false positives; class imbalance focus
+2026_T_Hybrid-Based-Ensemble,,no,no,FCM clustering plus ensemble classifier for accuracy; no reliability family
+2021_Zhang_Modality-aware-Mutual,A6,no,no,Modality-specific mutual learning models handle missing modalities; mainly liver fusion
+2022_Azad_Style-matching-brain,T5,yes,no,Full-to-missing modality feature distillation via style matching
+2024_Cheng_Frequency-filtering-prompt,A6;T5,yes,no,Prompt network for any missing case plus probabilistic missing-data simulation
+2021_Khanzhina_DropFilter-Uncertainty-Estimation,A2,yes,yes,Title only; dropout-type filter sampling for uncertainty
+2022_Ostmeier_Evaluator-Performance-metrics,,yes,no,Metrics study for uncertain small or empty references; no method family
+2024_Zhao_Evidence-modeling-reliability,A4,yes,no,Contextual discounted evidential network for modality reliability
+2018_Pereira_Adaptive-feature-recombination,,no,no,Feature recalibration architecture for accuracy
+2023_Schwehr_Brain-tumor-segmentation,I1,yes,no,TTA and energy-based model for voxel uncertainty
+2022_Zeineldin_Multimodal-Networks-Brain,E4,no,no,Accuracy ensemble; evaluated on Sub-Saharan Africa cohort
+2025_Shi_FedAMM-Federated-Learning,A6;T6,yes,yes,Title only; federated learning with arbitrary missing modalities
+2026_Cheng_Robust-Brain-Tumor,A6;T5,yes,no,Framework adapting to available inputs; knowledge transfer across modalities
+2021_Wang_Adversarial-training-Network,T5,yes,no,Co-training full and missing modality with knowledge transfer
+2026_Wakili_TumorVisNet-Hybrid-Model,E4,yes,no,No-retraining evaluation across eight BraTS cohorts under dataset shift
+2025_Hu_modal-Federated-Learning,A6;T6,yes,no,Mix-modal FL; modality encoders and memory compensate missing modalities
+2022_Liu_bidirectional-multilayer-contrastive,T3,yes,no,UDA for cross-modality segmentation with image translation
+2019_Tixier_Reliability-tumor-segmentation,,yes,no,Inter-rater and method variability effect on radiomics; evaluation only
+2025_Xie_CCSD-Cross-Modal,A6;T5,yes,no,Arbitrary modality combinations; self-distillation and progressive modality dropout
+2026_Azzawi_Deep-Learning-Approach,T2,no,no,Uncertainty-driven loss focuses on ambiguous regions
+2022_Lyu_SoftDropConnect-Effective-Efficient,A2,yes,no,SoftDropConnect stochastic weights at test for uncertainty
+2021_Khanzhina_Monte-Carlo-Concrete,A2,yes,yes,Title only; MC concrete DropPath for epistemic uncertainty
+2025_Li_Synthetic-Poisoning-Attacks,,yes,no,Impact of synthetic data contamination on robustness; analysis only
+2025_Zhao_Adaptive-auxiliary-diffusion,A6;D3,yes,yes,Title only; diffusion auxiliary for random missing modalities
+2021_He_Cross-Modality-Brain,T3,yes,no,Bidirectional UDA across modalities
+2023_Konwer_MagNET-Modality-Agnostic,A6,yes,yes,Title only; modality-agnostic network for missing modalities
+2020_Li_TumorGAN-Multi-Modal,,no,no,GAN data augmentation for data scarcity not robustness
+2026_Zhang_Topology-aware-deep,A7,no,no,Persistent homology topology consistency constraint
+2025_Kang_Multi-Modality-Uncertainty,T2,yes,no,Uncertainty-based fusion of modality branches
+2025_Wen_deep-ensemble-learning,,no,no,Multi-task seg and grading; ensemble not for uncertainty
+2021_Shen_Labeling-Cost-Sensitive,I7,no,no,Batch active learning with uncertainty acquisition
+2026_Zaheer_Lesion-Segmentation-from,A7;D4;E1;T2,yes,no,SAM pseudo-masks; shape priors; uncertainty-aware optimisation; noise-robust supervision
+2025_Li_DeepGlioSeg-advanced-glioma,I1;I6,no,no,TTA and volume-constrained post-processing for accuracy
+2024_Qin_Uncertainty-generation-based,E2,yes,no,Diffusion segmenter with uncertainty-weighted step fusion
+2026_Leng_Contrastive-Geometry-Aware,T5,yes,yes,Title only; prototype knowledge distillation for missing modality
+2026_Jhawar_Hypothesis-Driven-Test,I3,yes,no,Selective test-time adaptation to pediatric and meningioma domains
+2026_Liu_Robust-source-free,D1;T3,yes,yes,Title only; source-free adaptation with style perturbation
+2026_Qiang_Toward-Modality-Robust,E1;T5,yes,no,Distilling BrainSegFounder into student for missing modalities
+2024_Uhm_Revisiting-Multi-Modal,D3,yes,no,Missing-modality synthesis configurations
+2024_Friedrich_cWDM-Conditional-Wavelet,D3,yes,no,Wavelet diffusion synthesis of missing modality
+2020_Sagar_Uncertainty-Quantification-using,A1,yes,no,Variational inference encoder-decoder for aleatoric and epistemic uncertainty
+2023_Ostrowski_Exploring-Weakly-Supervised,,no,no,Weakly supervised CAM ensemble for accuracy
+2025_Maurya_TCSA-Text-Driven,E3;T3,yes,no,Text-driven UDA across modalities
+2017_Wang_DeepIGeoS-Deep-Interactive,I7,no,no,Interactive CNN refinement with user interactions
+2024_Fu_Unsupervised-Domain-Adaptation,E4;T3,yes,no,UDA adult to pediatric glioma (under-represented cohort)
+2026_Rai_Unified-Attention-Framework,,no,no,Joint MRI/CT Attention U-Net; focal Tversky for imbalance not calibration
+2025_Yi_Multi-scale-Segmentation,A6,yes,no,Network for missing-modality MRI with adaptive modal weighting
+2026_Victoria_Image-Classification-Detection,E3;I5,no,no,Uncertainty-aware filtering of unreliable predictions; Gemini LLM guidance
+2022_Xu_Learning-Morphological-Feature,,no,no,Semi-supervised consistency; calibration only reported effect
+2021_Kofler_using-appropriate-segmentation,,no,no,Metric vs expert perception study; compound losses
+2026_Mosquera-Rojas_Towards-Trustworthy-Glioma,A2;A3;I5,yes,no,MC dropout and ensembles; calibration; error detection; selective prediction
+2020_Kao_Improving-Patch-Based,A7,no,no,Brain parcellation atlas location prior; ensemble for accuracy
+2024_Hu_conflict-free-multi,A4,no,no,Dempster-Shafer evidential fusion of output heads; accuracy focus
+2026_Ramedani_Cross-Domain-Adaptation,,no,no,Reuse of whole-body architecture; not domain adaptation proper
+2026_Sayduzzaman_Self-Supervised-Transformer,,no,no,DINO self-supervised framework for label scarcity
+2020_Patel_Segmentation-Survival-Prediction,,yes,yes,Title only; uncertainty estimation task but method unknown
+2024_Wang_Patch-Level-Knowledge,T5,yes,no,Multi-to-single modality patch-level distillation
+2020_Zhang_Disentangling-Human-Error,D4,yes,no,Jointly learns annotator reliability and true labels
+2022_Liu_SELF-SEMANTIC-CONTOUR,T3,yes,no,Contour-guided adversarial UDA across modalities
+2017_Rezaei_Conditional-Adversarial-Network,,no,yes,Title only; conditional GAN segmentation
+2022_Hoebel_know-this-segmentation,A2;A3;I5,yes,no,Ensembles and MC dropout uncertainty for quality assessment under shift
+2024_Barfoot_Average-Calibration-Error,T1,yes,no,Differentiable average calibration error auxiliary loss
+2023_Diao_Joint-learning-based,A6;T5,yes,no,Complete-to-single transfer and feature reconstruction for missing modalities
+2023_Chang_Mining-multi-center,D3,no,no,Distributed GAN synthetic learning with missing modality completion
+2022_Huang_Evidence-fusion-with,A4,yes,no,Evidential segmentation with discounted modality reliability fusion
+2021_Deng_Interactive-Segmentation-With,I7,no,no,Interactive segmentation with active learning
+2018_Wang_Aleatoric-uncertainty-estimation,A2;I1,yes,no,TTA aleatoric uncertainty combined with test-time dropout
+2025_Wang_SmaRT-Style-Modulated,A7;D1;E4;I3,yes,no,TTA with style augmentation; structural priors; SSA and pediatric cohorts
+2026_Liu_Uncertainty-aware-feature,I3;T2,yes,no,Uncertainty-aware gated fusion and single-image TTA for missing T1ce
+2018_Min_Stream-Mutual-Attention,D4,yes,no,Attention down-weights gradients from noisy labels
+2025_Zhou_DFuse-Disentangled-feature,A2,yes,no,MC dropout at inference for voxel uncertainty
+2025_Khan_Calibrated-Robust-Foundation,E1;T1;T3,yes,no,CLIP/SAM with calibration penalty and covariate-shift regulariser
+2023_Maillard_Towards-generation-glioblastoma,T5,no,no,Four-modality teacher to single-modality student distillation; thesis on atlases
+2026_Batal_Uncertainty-Aware-Risk,,no,no,Survival model with bootstrap uncertainty; segmentation only feature extractor
+2025_Kabir_Bayesian-deep-segmentation,A1,yes,no,Bayesian segmentation with uncertainty to correct misclassifications on follow-up MRI
+2026_Hattat_Dataset-Aware-Cold,I7,no,no,Cold-start active learning sample selection
+2026_Syamala_Uncertainty-Aware-Brain,A2,yes,no,UNet++ with MC dropout uncertainty maps
+2025_Kebaili_Diff-Adaptive-Multi,D3,yes,no,Diffusion imputation of missing modalities
+2026_Liu_DARE-FUSE-domain,T2,no,no,Pixel-wise uncertainty regularises boundaries; joint seg and classification
+2022_Zhang_Harmonizing-Pathological-Normal,,no,no,Pseudo-healthy synthesis for enhancement
+2026_Tong_Reference-Magnetic-Resonance,I5,yes,no,No-reference image quality assessment used to select training images
+2021_Vorontsov_Label-noise-segmentation,,yes,no,Analysis of biased vs unbiased label noise; no mitigation method
+2024_Hou_MBDR-Network-Brain,A6,yes,yes,Title only; network for incomplete modalities
+2026_Balamurugan_Self-regularized-ensemble,A1,no,no,Bayesian uncertainty modelling in segmentation net; classification focus
+2018_Perkuhn_Clinical-Evaluation-Multiparametric,,yes,no,Multi-centre heterogeneous protocol evaluation of DeepMedic
+2026_Pal_Uncertainty-aware-multi,A2,yes,no,MC dropout across U-Net variants
+2025_Haider_Interpretable-Deep-Learning,D2,no,no,Nyul histogram matching augmentation; mainly classification
+2026_Akanuma_Evaluation-image-quality,,yes,no,Simulated motion artefacts vs segmentation agreement; evaluation only
+2023_Hu_Mixture-calibrated-networks,A3;T3,yes,yes,Title only; mixture of calibrated networks for domain generalisation
+2026_Temtam_Adult-pediatric-domain,E4;T3,yes,no,Adult-to-pediatric domain alignment plus uncertainty modelling
+2022_Zhang_PixelSeg-Pixel-Pixel,A5;I7,yes,no,Stochastic multi-hypothesis segmentation; interactive uncertainty segmentation
+2026_Kuang_Light-Ultra-Lightweight,T2,no,no,Teacher-uncertainty-weighted distillation for lightweight model
+2023_Lee_RobustSsF-Robust-Missing,A6,yes,yes,Title only; scenario-specific fusion for missing modalities
+2019_Kuzina_Bayesian-Generative-Models,A1,no,no,Bayesian generative prior for weights in knowledge transfer
+2020_Zaharchuk_Fellow-Combining-Domain,,no,no,Editorial on Bayesian network diagnosis
+2024_Upadhyay_Deep-Neural-Networks,,no,no,Generic U-Net pipeline
+2023_Liu_M3AE-Multimodal-Representation,A6;D3;T5,yes,no,Catch-all model; modality dropout masking; model inversion substitute; self-distillation
+2025_Liu_Federated-modality-specific,A6;T6,yes,no,FL with modality-specific encoders for clients missing modalities
+2026_Guo_AMGFormer-Adaptive-Multi,A6,yes,no,Stable fusion across 15 modality combinations
+2022_Yang_Quantifying-Uncertainty-Multi,I1,yes,no,Spherical projection transforms give multiple predictions for uncertainty
+2024_Ye_Optimizing-topology-convolutional,,no,no,GA-tuned CNN/ANN; topology means architecture
+2025_Li_Disentangled-Contrastive-Learning,A6,yes,no,Disentangled representations robust to missing modalities
+2018_Gholami_Novel-Domain-Adaptation,T3,no,no,Biophysics GAN synthetic images framed as domain adaptation

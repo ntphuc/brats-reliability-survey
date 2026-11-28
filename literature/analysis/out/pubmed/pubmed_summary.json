@@ -1,0 +1,16 @@
+{
+ "query": "(\"brain tumor\"[tiab] OR \"brain tumour\"[tiab] OR \"brain tumors\"[tiab] OR glioma[tiab] OR glioblastoma[tiab] OR BraTS[tiab]) AND (uncertainty[tiab] OR Bayesian[tiab] OR \"Monte Carlo dropout\"[tiab] OR ensemble[tiab] OR evidential[tiab] OR calibration[tiab] OR calibrated[tiab] OR miscalibration[tiab] OR overconfidence[tiab] OR robustness[tiab] OR \"domain shift\"[tiab] OR \"distribution shift\"[tiab] OR \"dataset shift\"[tiab] OR \"domain generalization\"[tiab] OR \"domain generalisation\"[tiab] OR \"scanner variability\"[tiab] OR \"image corruption\"[tiab] OR \"motion artifact\"[tiab] OR \"motion artefact\"[tiab] OR \"missing modality\"[tiab] OR \"missing modalities\"[tiab] OR \"incomplete modalities\"[tiab] OR \"incomplete multimodal\"[tiab] OR \"absent modalities\"[tiab] OR \"quality control\"[tiab] OR \"failure detection\"[tiab] OR \"quality assessment\"[tiab] OR \"out-of-distribution\"[tiab] OR \"error detection\"[tiab] OR \"segmentation quality\"[tiab] OR conformal[tiab] OR \"inter-rater\"[tiab] OR interrater[tiab] OR \"inter-observer\"[tiab] OR \"label noise\"[tiab] OR \"noisy labels\"[tiab] OR \"multiple annotators\"[tiab] OR \"annotation variability\"[tiab] OR adversarial[tiab] OR trustworthy[tiab] OR trustworthiness[tiab] OR reliability[tiab] OR \"uncertainty-aware\"[tiab] OR \"safe deployment\"[tiab]) AND 2015:2026[dp]",
+ "date": "2026-11-26",
+ "pubmed_records": 3504,
+ "already_in_primary_search": 566,
+ "pubmed_only": 2938,
+ "pubmed_only_excluded": {
+  "not_segmentation": 2810,
+  "no_reliability_focus": 27,
+  "not_brain_tumour": 81,
+  "out_of_period": 8,
+  "not_mri": 3
+ },
+ "pubmed_only_included": 9,
+ "pubmed_only_included_primary": 9
+}

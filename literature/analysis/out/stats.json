@@ -1,0 +1,500 @@
+{
+  "prisma": {
+    "identified": 3078,
+    "screened_ta": 3078,
+    "excluded_ta:foundational_background": 31,
+    "excluded_ta:out_of_period": 1,
+    "excluded_ta:not_mri": 251,
+    "excluded_ta:no_reliability_focus": 1348,
+    "screen_src:abstract": 519,
+    "excluded_ta:not_segmentation": 344,
+    "screen_src:title_only": 53,
+    "excluded_ta:no_reliability_focus(title_only)": 268,
+    "excluded_ta:not_segmentation(title_only)": 95,
+    "screen_src:pdf_first_page": 5,
+    "excluded_ta:out_of_period(title_only)": 2,
+    "excluded_ta:not_brain_tumour(title_only)": 152,
+    "excluded_ta:not_brain_tumour": 9,
+    "included_ta": 577,
+    "included_ta_primary": 537,
+    "surveys": 40,
+    "fulltext_available": 198,
+    "fulltext_not_available": 379,
+    "excluded_ft:domain_not_central": 9,
+    "included_ft": 189
+  },
+  "n_primary": 537,
+  "n_per_year": {
+    "2015": 1,
+    "2016": 3,
+    "2017": 6,
+    "2018": 14,
+    "2019": 17,
+    "2020": 30,
+    "2021": 33,
+    "2022": 32,
+    "2023": 47,
+    "2024": 70,
+    "2025": 124,
+    "2026": 160
+  },
+  "families": {
+    "D1": {
+      "name": "Robustness augmentation",
+      "tier": "D",
+      "n_ta": 3,
+      "share_all": 0.00558659217877095,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.007481296758104738,
+      "growth_ratio": 8.481296758104738,
+      "first_year": 2024,
+      "poisson": null,
+      "n_ft": 1
+    },
+    "D2": {
+      "name": "Harmonisation",
+      "tier": "D",
+      "n_ta": 19,
+      "share_all": 0.035381750465549346,
+      "share_2018_2022": 0.023809523809523808,
+      "share_2023_2026": 0.0399002493765586,
+      "growth_ratio": 1.6485705122989072,
+      "first_year": 2020,
+      "poisson": {
+        "irr": 1.1133085310285618,
+        "lo": 0.8845453029853081,
+        "hi": 1.4012350538495382,
+        "dispersion": 1.0
+      },
+      "n_ft": 9
+    },
+    "D3": {
+      "name": "Missing-modality synthesis",
+      "tier": "D",
+      "n_ta": 33,
+      "share_all": 0.061452513966480445,
+      "share_2018_2022": 0.07142857142857142,
+      "share_2023_2026": 0.059850374064837904,
+      "growth_ratio": 0.8401432316644287,
+      "first_year": 2019,
+      "poisson": {
+        "irr": 0.9369587881154827,
+        "lo": 0.7524005340728689,
+        "hi": 1.166787808980757,
+        "dispersion": 2.3734453186981814
+      },
+      "n_ft": 36
+    },
+    "D4": {
+      "name": "Label noise / multi-rater",
+      "tier": "D",
+      "n_ta": 19,
+      "share_all": 0.035381750465549346,
+      "share_2018_2022": 0.06349206349206349,
+      "share_2023_2026": 0.02493765586034913,
+      "growth_ratio": 0.4021836867344315,
+      "first_year": 2016,
+      "poisson": {
+        "irr": 0.8652045086405952,
+        "lo": 0.7220459251728729,
+        "hi": 1.036746854561624,
+        "dispersion": 1.0
+      },
+      "n_ft": 13
+    },
+    "A1": {
+      "name": "Bayesian NN",
+      "tier": "A",
+      "n_ta": 13,
+      "share_all": 0.024208566108007448,
+      "share_2018_2022": 0.05555555555555555,
+      "share_2023_2026": 0.014962593516209476,
+      "growth_ratio": 0.2822462507777707,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 0.8289500117428498,
+        "lo": 0.6733684745226445,
+        "hi": 1.0204786056484183,
+        "dispersion": 1.0
+      },
+      "n_ft": 16
+    },
+    "A2": {
+      "name": "MC Dropout",
+      "tier": "A",
+      "n_ta": 31,
+      "share_all": 0.05772811918063315,
+      "share_2018_2022": 0.06349206349206349,
+      "share_2023_2026": 0.057356608478802994,
+      "growth_ratio": 0.904864960414617,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 1.091378422893939,
+        "lo": 0.8779414016249033,
+        "hi": 1.356704285449972,
+        "dispersion": 1.5403578444240675
+      },
+      "n_ft": 28
+    },
+    "A3": {
+      "name": "Ensembles",
+      "tier": "A",
+      "n_ta": 26,
+      "share_all": 0.048417132216014895,
+      "share_2018_2022": 0.07936507936507936,
+      "share_2023_2026": 0.0399002493765586,
+      "growth_ratio": 0.5089306163782722,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 0.9235443239107576,
+        "lo": 0.7883318199872505,
+        "hi": 1.0819481043421189,
+        "dispersion": 1.0
+      },
+      "n_ft": 29
+    },
+    "A4": {
+      "name": "Evidential",
+      "tier": "A",
+      "n_ta": 12,
+      "share_all": 0.0223463687150838,
+      "share_2018_2022": 0.03968253968253968,
+      "share_2023_2026": 0.017456359102244388,
+      "growth_ratio": 0.45366782030487574,
+      "first_year": 2019,
+      "poisson": {
+        "irr": 0.8802407780397353,
+        "lo": 0.6667426175622063,
+        "hi": 1.162103346801149,
+        "dispersion": 1.5360433187321816
+      },
+      "n_ft": 5
+    },
+    "A5": {
+      "name": "Generative multi-hypothesis",
+      "tier": "A",
+      "n_ta": 2,
+      "share_all": 0.0037243947858473,
+      "share_2018_2022": 0.007936507936507936,
+      "share_2023_2026": 0.0024937655860349127,
+      "growth_ratio": 0.3909542307641199,
+      "first_year": 2020,
+      "poisson": null,
+      "n_ft": 7
+    },
+    "A6": {
+      "name": "Missing-modality architectures",
+      "tier": "A",
+      "n_ta": 158,
+      "share_all": 0.2942271880819367,
+      "share_2018_2022": 0.2222222222222222,
+      "share_2023_2026": 0.32169576059850374,
+      "growth_ratio": 1.4456256074596983,
+      "first_year": 2016,
+      "poisson": {
+        "irr": 1.0161753783447454,
+        "lo": 0.8902432601574424,
+        "hi": 1.1599216144264497,
+        "dispersion": 3.4515165202864657
+      },
+      "n_ft": 65
+    },
+    "A7": {
+      "name": "Shape / topology priors",
+      "tier": "A",
+      "n_ta": 37,
+      "share_all": 0.06890130353817504,
+      "share_2018_2022": 0.031746031746031744,
+      "share_2023_2026": 0.0798004987531172,
+      "growth_ratio": 2.467489782572169,
+      "first_year": 2015,
+      "poisson": {
+        "irr": 1.2644169250038408,
+        "lo": 0.8691576557096836,
+        "hi": 1.8394248152031272,
+        "dispersion": 3.512617394167824
+      },
+      "n_ft": 10
+    },
+    "T1": {
+      "name": "Calibration losses",
+      "tier": "T",
+      "n_ta": 2,
+      "share_all": 0.0037243947858473,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.004987531172069825,
+      "growth_ratio": 5.987531172069825,
+      "first_year": 2023,
+      "poisson": null,
+      "n_ft": 2
+    },
+    "T2": {
+      "name": "Uncertainty-guided learning",
+      "tier": "T",
+      "n_ta": 40,
+      "share_all": 0.074487895716946,
+      "share_2018_2022": 0.07936507936507936,
+      "share_2023_2026": 0.07481296758104738,
+      "growth_ratio": 0.9433570921599813,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 1.0678717823745951,
+        "lo": 0.8537296632967675,
+        "hi": 1.3357274470097615,
+        "dispersion": 2.225376404211332
+      },
+      "n_ft": 25
+    },
+    "T3": {
+      "name": "Domain generalisation / adaptation",
+      "tier": "T",
+      "n_ta": 59,
+      "share_all": 0.10986964618249534,
+      "share_2018_2022": 0.09523809523809523,
+      "share_2023_2026": 0.1172069825436409,
+      "growth_ratio": 1.228276414357476,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 1.0817641598023,
+        "lo": 0.9540579480906356,
+        "hi": 1.226564591568819,
+        "dispersion": 1.0
+      },
+      "n_ft": 27
+    },
+    "T4": {
+      "name": "Adversarial training",
+      "tier": "T",
+      "n_ta": 21,
+      "share_all": 0.03910614525139665,
+      "share_2018_2022": 0.10317460317460317,
+      "share_2023_2026": 0.014962593516209476,
+      "growth_ratio": 0.153229223148133,
+      "first_year": 2017,
+      "poisson": {
+        "irr": 0.7163792924195815,
+        "lo": 0.5659499654733035,
+        "hi": 0.906792688251853,
+        "dispersion": 1.9433593634882627
+      },
+      "n_ft": 12
+    },
+    "T5": {
+      "name": "Modality dropout / distillation",
+      "tier": "T",
+      "n_ta": 35,
+      "share_all": 0.06517690875232775,
+      "share_2018_2022": 0.015873015873015872,
+      "share_2023_2026": 0.08229426433915212,
+      "growth_ratio": 4.936536832894245,
+      "first_year": 2021,
+      "poisson": {
+        "irr": 1.1495769779966794,
+        "lo": 0.920827475201886,
+        "hi": 1.4351518215181849,
+        "dispersion": 1.5695188639232516
+      },
+      "n_ft": 29
+    },
+    "T6": {
+      "name": "Federated learning",
+      "tier": "T",
+      "n_ta": 10,
+      "share_all": 0.0186219739292365,
+      "share_2018_2022": 0.007936507936507936,
+      "share_2023_2026": 0.022443890274314215,
+      "growth_ratio": 2.6233838139996366,
+      "first_year": 2022,
+      "poisson": {
+        "irr": 1.2295125393225534,
+        "lo": 0.8539776282020854,
+        "hi": 1.7701881576617415,
+        "dispersion": 1.0
+      },
+      "n_ft": 5
+    },
+    "I1": {
+      "name": "Test-time augmentation",
+      "tier": "I",
+      "n_ta": 19,
+      "share_all": 0.035381750465549346,
+      "share_2018_2022": 0.05555555555555555,
+      "share_2023_2026": 0.029925187032418952,
+      "growth_ratio": 0.5468107726753842,
+      "first_year": 2018,
+      "poisson": {
+        "irr": 0.8863508641562895,
+        "lo": 0.7410623881428754,
+        "hi": 1.0601237722499763,
+        "dispersion": 1.0
+      },
+      "n_ft": 20
+    },
+    "I2": {
+      "name": "Post-hoc calibration",
+      "tier": "I",
+      "n_ta": 5,
+      "share_all": 0.00931098696461825,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.012468827930174564,
+      "growth_ratio": 13.468827930174564,
+      "first_year": 2025,
+      "poisson": {
+        "irr": 2.4364118494647395,
+        "lo": 0.7383246893910139,
+        "hi": 8.039962343814372,
+        "dispersion": 1.0
+      },
+      "n_ft": 5
+    },
+    "I3": {
+      "name": "Test-time adaptation",
+      "tier": "I",
+      "n_ta": 8,
+      "share_all": 0.0148975791433892,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.0199501246882793,
+      "growth_ratio": 20.950124688279303,
+      "first_year": 2025,
+      "poisson": {
+        "irr": 2.079139304360991,
+        "lo": 0.9276093475170414,
+        "hi": 4.660173227565811,
+        "dispersion": 1.0
+      },
+      "n_ft": 4
+    },
+    "I4": {
+      "name": "Conformal prediction",
+      "tier": "I",
+      "n_ta": 4,
+      "share_all": 0.0074487895716946,
+      "share_2018_2022": 0.007936507936507936,
+      "share_2023_2026": 0.007481296758104738,
+      "growth_ratio": 0.9490616265729991,
+      "first_year": 2019,
+      "poisson": null,
+      "n_ft": 2
+    },
+    "I5": {
+      "name": "Failure detection / QC / OOD",
+      "tier": "I",
+      "n_ta": 22,
+      "share_all": 0.040968342644320296,
+      "share_2018_2022": 0.03968253968253968,
+      "share_2023_2026": 0.04239401496259352,
+      "growth_ratio": 1.0666496069619165,
+      "first_year": 2021,
+      "poisson": {
+        "irr": 1.0747766601980944,
+        "lo": 0.8764463217798704,
+        "hi": 1.3179870125539737,
+        "dispersion": 1.0
+      },
+      "n_ft": 16
+    },
+    "I6": {
+      "name": "Post-processing",
+      "tier": "I",
+      "n_ta": 12,
+      "share_all": 0.0223463687150838,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.029925187032418952,
+      "growth_ratio": 30.92518703241895,
+      "first_year": 2023,
+      "poisson": {
+        "irr": 1.3378108893077207,
+        "lo": 0.9186946213879055,
+        "hi": 1.948131548703847,
+        "dispersion": 1.0
+      },
+      "n_ft": 21
+    },
+    "I7": {
+      "name": "Human-in-the-loop",
+      "tier": "I",
+      "n_ta": 19,
+      "share_all": 0.035381750465549346,
+      "share_2018_2022": 0.03968253968253968,
+      "share_2023_2026": 0.029925187032418952,
+      "growth_ratio": 0.760158713633396,
+      "first_year": 2017,
+      "poisson": {
+        "irr": 0.9440169292947367,
+        "lo": 0.7626040859374682,
+        "hi": 1.1685853501552543,
+        "dispersion": 1.1405359445697427
+      },
+      "n_ft": 6
+    },
+    "E1": {
+      "name": "Foundation models (SAM)",
+      "tier": "E",
+      "n_ta": 26,
+      "share_all": 0.048417132216014895,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.06483790523690773,
+      "growth_ratio": 65.83790523690773,
+      "first_year": 2024,
+      "poisson": {
+        "irr": 1.6936585575109335,
+        "lo": 1.190257695156872,
+        "hi": 2.409964935410025,
+        "dispersion": 1.0
+      },
+      "n_ft": 12
+    },
+    "E2": {
+      "name": "Diffusion segmentation",
+      "tier": "E",
+      "n_ta": 9,
+      "share_all": 0.01675977653631285,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.022443890274314215,
+      "growth_ratio": 23.443890274314214,
+      "first_year": 2023,
+      "poisson": {
+        "irr": 1.1734297704551222,
+        "lo": 0.776623886675606,
+        "hi": 1.7729784646264746,
+        "dispersion": 1.3184269061500813
+      },
+      "n_ft": 7
+    },
+    "E3": {
+      "name": "Vision-language",
+      "tier": "E",
+      "n_ta": 12,
+      "share_all": 0.0223463687150838,
+      "share_2018_2022": 0.0,
+      "share_2023_2026": 0.029925187032418952,
+      "growth_ratio": 30.92518703241895,
+      "first_year": 2025,
+      "poisson": {
+        "irr": 2.801525236966932,
+        "lo": 1.1733521483187426,
+        "hi": 6.688992443239263,
+        "dispersion": 1.0
+      },
+      "n_ft": 6
+    },
+    "E4": {
+      "name": "Fairness / subgroups",
+      "tier": "E",
+      "n_ta": 36,
+      "share_all": 0.0670391061452514,
+      "share_2018_2022": 0.023809523809523808,
+      "share_2023_2026": 0.08229426433915212,
+      "growth_ratio": 3.3573503860310834,
+      "first_year": 2019,
+      "poisson": {
+        "irr": 1.1193313228923092,
+        "lo": 0.8827523580138883,
+        "hi": 1.4193138075855867,
+        "dispersion": 1.989665210237444
+      },
+      "n_ft": 24
+    }
+  },
+  "note": "AUTO-coded draft (regex on title/abstract and on full text without references). Verify a >=20% sample by hand and report Cohen's kappa before using in the paper."
+}

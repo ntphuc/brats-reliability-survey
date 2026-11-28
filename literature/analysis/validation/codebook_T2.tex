@@ -1,0 +1,52 @@
+\centering
+\caption{Codebook: method families and assignment rules. A study may carry
+several families. Goals: G1 uncertainty estimation, G2 calibration, G3
+artefact robustness, G4 missing-sequence robustness, G5 population/scanner
+robustness, G6 failure detection/QC, G7 label uncertainty.}
+\label{tab:codebook}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.6cm}p{3.6cm}p{8.6cm}p{1.6cm}@{}}
+\toprule
+Code & Family & Assignment rule (examples) & Main goals \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{D -- Data}} \\
+D1 & Robustness augmentation & augmentation aimed at artefacts or shift (motion, bias field, style); not standard flips/crops & G3, G5 \\
+D2 & Harmonisation & intensity / scanner harmonisation, histogram matching, style transfer between sites & G5 \\
+D3 & Sequence synthesis & imputing missing sequences (GAN, diffusion, regression) before or within segmentation & G4 \\
+D4 & Label noise / multi-rater & learning from several annotators, label fusion, noise-robust objectives & G7 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{A -- Architecture / model}} \\
+A1 & Bayesian NN & variational inference, Bayes-by-backprop, Laplace & G1 \\
+A2 & MC dropout & dropout (or DropConnect) kept active at inference & G1, G2 \\
+A3 & Ensembles & deep, snapshot, multi-head or architecture ensembles used for uncertainty or calibration & G1, G2 \\
+A4 & Evidential & Dirichlet / Beta outputs, subjective logic, prior networks & G1, G2 \\
+A5 & Multi-hypothesis & Prob.\ U-Net, PHiSeg, cVAE, stochastic segmentation networks & G1, G7 \\
+A6 & Missing-modality architecture & networks accepting any subset of sequences (HeMIS, RFNet, mmFormer) & G4 \\
+A7 & Shape / topology priors & anatomical or hierarchical constraints (ET $\subset$ TC $\subset$ WT), topology losses & G3, G5 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{T -- Training}} \\
+T1 & Calibration losses & focal, label smoothing, margin-based or spatially varying label smoothing & G2 \\
+T2 & Uncertainty-guided learning & aleatoric losses, uncertainty-weighted losses or pseudo-labels & G1, G7 \\
+T3 & Domain generalisation / adaptation & DG, UDA, source-free adaptation at training time & G5 \\
+T4 & Adversarial training & training with adversarial perturbations & G3 \\
+T5 & Modality dropout / distillation & random sequence dropping, full-to-missing knowledge distillation & G4 \\
+T6 & Federated learning & FL evaluated for robustness or reliability & G5 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{I -- Inference / post-hoc}} \\
+I1 & Test-time augmentation & aggregating predictions over input transformations & G1 \\
+I2 & Post-hoc calibration & temperature / Platt / isotonic scaling, region- or voxel-wise & G2 \\
+I3 & Test-time adaptation & TENT, BN statistics adaptation, test-time training & G5 \\
+I4 & Conformal prediction & conformal sets, conformal risk control & G1, G6 \\
+I5 & Failure detection / QC / OOD & case-level quality prediction, OOD detection, selective prediction & G6 \\
+I6 & Post-processing & connected components, small-ET removal, thresholding as a reliability step & G6 \\
+I7 & Human-in-the-loop & uncertainty-guided correction, active learning, referral & G6, G7 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{E -- Emerging}} \\
+E1 & Foundation models & SAM, MedSAM, SAM-Med3D and adapters & G5, G1 \\
+E2 & Diffusion segmentation & diffusion models as segmenter or sampler & G1, G4 \\
+E3 & Vision--language & text priors, report supervision, LLM assistance & G5, G7 \\
+E4 & Population-aware / fairness & per-group evaluation, under-represented cohorts, DRO & G5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

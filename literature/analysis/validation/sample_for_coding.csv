@@ -1,0 +1,109 @@
+id,year,title
+2026_Sun_Structure-Aware-Attention,2026,Structure-Aware Attention Prototype Network for Cross-Modality Few-Shot Brain Tumor Segmentation
+2025_Wang_Hypergraph-Tversky-Aware,2025,Hypergraph Tversky-Aware Domain Incremental Learning for Brain Tumor Segmentation with Missing Modalities
+2023_Wang_Improving-brain-tumor,2023,Improving brain tumor segmentation with anatomical prior-informed pre-training
+2026_Cao_Research-Brain-Tumor,2026,Research on Brain Tumor MRI Image Segmentation Method Based on BiomedCLIP
+2025_Yan_Adaptive-Fusion-Edge,2025,Adaptive Fusion and Edge‐Oriented Enhancement for Brain Tumor Segmentation With Missing Modalities
+2026_Sadique_CarveMix-Addressing-Rare,2026,CarveMix-RC: Addressing Rare-Class Imbalance Through Lesion-Aware Synthetic Augmentation for Brain Metastasis Segmentation
+2026_T_Hybrid-Based-Ensemble,2026,**A Hybrid FCM-Based Ensemble Framework for Brain Tumor Segmentation
+2021_Zhang_Modality-aware-Mutual,2021,Modality-aware Mutual Learning for Multi-modal Medical Image Segmentation
+2022_Azad_Style-matching-brain,2022,SMU-Net: Style matching U-Net for brain tumor segmentation with missing modalities
+2024_Cheng_Frequency-filtering-prompt,2024,Frequency filtering prompt tuning for medical image semantic segmentation with missing modalities
+2021_Khanzhina_DropFilter-Uncertainty-Estimation,2021,DropFilter for Uncertainty Estimation in Brain Tumor Segmentation
+2022_Ostmeier_Evaluator-Performance-metrics,2022,"USE-Evaluator: Performance metrics for medical image segmentation models supervised by uncertain, small or empty reference annotations in neuroimaging"
+2024_Zhao_Evidence-modeling-reliability,2024,Evidence modeling for reliability learning and interpretable decision-making under multi-modality medical image segmentation
+2018_Pereira_Adaptive-feature-recombination,2018,Adaptive feature recombination and recalibration for semantic segmentation: application to brain tumor segmentation in MRI
+2023_Schwehr_Brain-tumor-segmentation,2023,"Brain tumor segmentation based on deep learning, attention mechanisms, and energy-based uncertainty predictions"
+2022_Zeineldin_Multimodal-Networks-Brain,2022,Multimodal CNN Networks for Brain Tumor Segmentation in MRI: A BraTS 2022 Challenge Solution
+2025_Shi_FedAMM-Federated-Learning,2025,FedAMM: Federated Learning for Brain Tumor Segmentation with Arbitrary Missing Modalities
+2026_Cheng_Robust-Brain-Tumor,2026,Robust Brain Tumor Segmentation with Incomplete MRI Modalities Using Hölder Divergence and Mutual Information-Enhanced Knowledge Transfer
+2021_Wang_Adversarial-training-Network,2021,ACN: Adversarial Co-training Network for Brain Tumor Segmentation with Missing Modalities
+2026_Wakili_TumorVisNet-Hybrid-Model,2026,TumorVisNet: A Hybrid CNN+ViT Model for Enhanced Brain Tumor Segmentation
+2025_Hu_modal-Federated-Learning,2025,Mix-modal Federated Learning for MRI Image Segmentation
+2022_Liu_bidirectional-multilayer-contrastive,2022,A bidirectional multilayer contrastive adaptation network with anatomical structure preservation for unpaired cross-modality medical image segmentation
+2019_Tixier_Reliability-tumor-segmentation,2019,Reliability of tumor segmentation in glioblastoma: impact on the robustness of MRI-radiomic features
+2025_Xie_CCSD-Cross-Modal,2025,CCSD: Cross-Modal Compositional Self-Distillation for Robust Brain Tumor Segmentation with Missing Modalities
+2026_Azzawi_Deep-Learning-Approach,2026,A Deep Learning Approach For Tumor Detection And Classification In Brain Mri Using Image Segmentation And Cnn Algorithm
+2022_Lyu_SoftDropConnect-Effective-Efficient,2022,SoftDropConnect (SDC) - Effective and Efficient Quantification of the Network Uncertainty in Deep MR Image Analysis
+2021_Khanzhina_Monte-Carlo-Concrete,2021,Monte Carlo Concrete DropPath for Epistemic Uncertainty Estimation in Brain Tumor Segmentation
+2025_Li_Synthetic-Poisoning-Attacks,2025,Synthetic Poisoning Attacks: The Impact of Poisoned MRI Image on U-Net Brain Tumor Segmentation
+2025_Zhao_Adaptive-auxiliary-diffusion,2025,Adaptive auxiliary diffusion for multi-modal brain tumor segmentation with random missing modalities
+2021_He_Cross-Modality-Brain,2021,Cross-Modality Brain Tumor Segmentation via Bidirectional Global-to-Local Unsupervised Domain Adaptation
+2023_Konwer_MagNET-Modality-Agnostic,2023,MagNET: Modality-Agnostic Network for Brain Tumor Segmentation and Characterization with Missing Modalities
+2020_Li_TumorGAN-Multi-Modal,2020,TumorGAN: A Multi-Modal Data Augmentation Framework for Brain Tumor Segmentation
+2026_Zhang_Topology-aware-deep,2026,Topology-aware deep learning for brain tumor segmentation in MRI
+2025_Kang_Multi-Modality-Uncertainty,2025,Multi-Modality Uncertainty for Medical Image Segmentation
+2025_Wen_deep-ensemble-learning,2025,A deep ensemble learning framework for glioma segmentation and grading prediction
+2021_Shen_Labeling-Cost-Sensitive,2021,Labeling Cost Sensitive Batch Active Learning For Brain Tumor Segmentation
+2026_Zaheer_Lesion-Segmentation-from,2026,Lesion Segmentation from Imperfect Medical Data via Weakly Supervised Learning with SAM and Explainable Vision Transformer.
+2025_Li_DeepGlioSeg-advanced-glioma,2025,DeepGlioSeg: advanced glioma MRI data segmentation with integrated local-global representation architecture
+2024_Qin_Uncertainty-generation-based,2024,Uncertainty-generation-based diffusion probability model for brain tumor segmentation
+2026_Leng_Contrastive-Geometry-Aware,2026,Contrastive Geometry-Aware Prototype Knowledge Distillation for Missing-Modality Brain Tumor Segmentation
+2026_Jhawar_Hypothesis-Driven-Test,2026,HD-TTA: Hypothesis-Driven Test-Time Adaptation for Safer Brain Tumor Segmentation
+2026_Liu_Robust-source-free,2026,Robust source-free few-shot brain tumor segmentation via style perturbation and heatmap-guided consistency
+2026_Qiang_Toward-Modality-Robust,2026,Toward Modality-Robust Brain Tumor Segmentation: Distilling Foundation Models for Incomplete Mri Scans
+2024_Uhm_Revisiting-Multi-Modal,2024,Revisiting 3D Multi-Modal Medical Image Generation: Model Configurations for Brain MR Image Synthesis
+2024_Friedrich_cWDM-Conditional-Wavelet,2024,cWDM: Conditional Wavelet Diffusion Models for Cross-Modality 3D Medical Image Synthesis
+2020_Sagar_Uncertainty-Quantification-using,2020,Uncertainty Quantification using Variational Inference for Biomedical Image Segmentation
+2023_Ostrowski_Exploring-Weakly-Supervised,2023,Exploring Weakly Supervised Semantic Segmentation Ensembles for Medical Imaging Systems
+2025_Maurya_TCSA-Text-Driven,2025,TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation
+2017_Wang_DeepIGeoS-Deep-Interactive,2017,DeepIGeoS: A Deep Interactive Geodesic Framework for Medical Image Segmentation
+2024_Fu_Unsupervised-Domain-Adaptation,2024,Unsupervised Domain Adaptation for Pediatric Brain Tumor Segmentation
+2026_Rai_Unified-Attention-Framework,2026,A Unified Attention U-Net Framework for Cross-Modality Tumor Segmentation in MRI and CT
+2025_Yi_Multi-scale-Segmentation,2025,Multi-scale Segmentation Network Fusing Edge Detection and Attention for Missing Modality Brain Tumor MRI
+2026_Victoria_Image-Classification-Detection,2026,AI Image Classification Detection Brain Tumor using C-RNN
+2022_Xu_Learning-Morphological-Feature,2022,Learning Morphological Feature Perturbations for Calibrated Semi-Supervised Segmentation
+2021_Kofler_using-appropriate-segmentation,2021,Are we using appropriate segmentation metrics? Identifying correlates of human expert perception for CNN training beyond rolling the DICE coefficient
+2026_Mosquera-Rojas_Towards-Trustworthy-Glioma,2026,Towards Trustworthy AI for Glioma Diagnosis: A Task-Aware Evaluation of Uncertainty Quantification
+2020_Kao_Improving-Patch-Based,2020,Improving Patch-Based Convolutional Neural Networks for MRI Brain Tumor Segmentation by Leveraging Location Information
+2024_Hu_conflict-free-multi,2024,A conflict-free multi-modal fusion network with spatial reinforcement transformers for brain tumor segmentation
+2026_Ramedani_Cross-Domain-Adaptation,2026,Cross-Domain Adaptation of a Whole-Body MRI Attention-Based 3D U-Net for Brain Tumor Segmentation
+2026_Sayduzzaman_Self-Supervised-Transformer,2026,A Self Supervised Transformer Based Framework for Brain Tumor Detection and Segmentation Using MRI
+2020_Patel_Segmentation-Survival-Prediction,2020,"Segmentation, Survival Prediction, and Uncertainty Estimation of Gliomas from Multimodal 3D MRI Using Selective Kernel Networks"
+2024_Wang_Patch-Level-Knowledge,2024,Patch-Level Knowledge Distillation and Regularization for Missing Modality Medical Image Segmentation
+2020_Zhang_Disentangling-Human-Error,2020,Disentangling Human Error from the Ground Truth in Segmentation of Medical Images
+2022_Liu_SELF-SEMANTIC-CONTOUR,2022,SELF-SEMANTIC CONTOUR ADAPTATION FOR CROSS MODALITY BRAIN TUMOR SEGMENTATION
+2017_Rezaei_Conditional-Adversarial-Network,2017,Conditional Adversarial Network for Semantic Segmentation of Brain Tumor
+2022_Hoebel_know-this-segmentation,2022,Do I know this? segmentation uncertainty under domain shift
+2024_Barfoot_Average-Calibration-Error,2024,Average Calibration Error: A Differentiable Loss for Improved Reliability in Image Segmentation
+2023_Diao_Joint-learning-based,2023,Joint learning-based feature reconstruction and enhanced network for incomplete multi-modal brain tumor segmentation
+2023_Chang_Mining-multi-center,2023,Mining multi-center heterogeneous medical data with distributed synthetic learning
+2022_Huang_Evidence-fusion-with,2022,Evidence fusion with contextual discounting for multi-modality medical image segmentation
+2021_Deng_Interactive-Segmentation-With,2021,3D Interactive Segmentation With Semi-Implicit Representation and Active Learning
+2018_Wang_Aleatoric-uncertainty-estimation,2018,Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks
+2025_Wang_SmaRT-Style-Modulated,2025,SmaRT: Style-Modulated Robust Test-Time Adaptation for Cross-Domain Brain Tumor Segmentation in MRI
+2026_Liu_Uncertainty-aware-feature,2026,Uncertainty-aware feature mapping and adaptive inference for brain tumor segmentation with missing contrast-enhanced T1-weighted imaging
+2018_Min_Stream-Mutual-Attention,2018,A Two-Stream Mutual Attention Network for Semi-Supervised Biomedical Segmentation with Noisy Labels
+2025_Zhou_DFuse-Disentangled-feature,2025,DFuse-Net: Disentangled feature fusion with uncertainty-aware learning for reliable multi-modal brain tumor segmentation
+2025_Khan_Calibrated-Robust-Foundation,2025,Calibrated and Robust Foundation Models for Vision-Language and Medical Image Tasks Under Distribution Shift
+2023_Maillard_Towards-generation-glioblastoma,2023,Towards the generation of glioblastoma atlases with deep learning methods : Tumor segmentation and metamorphic image registration. (Vers la génération d'altlas de glioblastomes avec des méthodes d'apprentissage profond : Segmentation de tumeurs et recalage métamorphique d'images)
+2026_Batal_Uncertainty-Aware-Risk,2026,Uncertainty-Aware Risk Stratification in Pediatric Low-Grade Glioma Using Multimodal Data.
+2025_Kabir_Bayesian-deep-segmentation,2025,A Bayesian deep segmentation framework for glioblastoma tumor segmentation using follow-up MRIs
+2026_Hattat_Dataset-Aware-Cold,2026,Dataset-Aware Cold-Start Active Learning for Annotation-Efficient 3D Medical Image Segmentation
+2026_Syamala_Uncertainty-Aware-Brain,2026,Uncertainty-Aware Brain Tumor Segmentation using UNet++ and Monte Carlo Dropout
+2025_Kebaili_Diff-Adaptive-Multi,2025,AMM-Diff: Adaptive Multi-Modality Diffusion Network for Missing Modality Imputation
+2026_Liu_DARE-FUSE-domain,2026,DARE-FUSE: domain aligned evidence guided learning for joint brain tumor MRI segmentation and classification
+2022_Zhang_Harmonizing-Pathological-Normal,2022,Harmonizing Pathological and Normal Pixels for Pseudo-Healthy Synthesis
+2026_Tong_Reference-Magnetic-Resonance,2026,NR-MRC: A No-Reference Magnetic Resonance Curve Estimation Network for Tumor MR Image Quality Assessment and Enhancement.
+2021_Vorontsov_Label-noise-segmentation,2021,Label noise in segmentation networks : mitigation must deal with bias
+2024_Hou_MBDR-Network-Brain,2024,MBDR-V2: A Network for MRI Brain Tumor Image Segmentation with Incomplete Modalities
+2026_Balamurugan_Self-regularized-ensemble,2026,Self regularized ensemble capsule network with uncertainty guided segmentation for multimodal brain tumor classification
+2018_Perkuhn_Clinical-Evaluation-Multiparametric,2018,Clinical Evaluation of a Multiparametric Deep Learning Model for Glioblastoma Segmentation Using Heterogeneous Magnetic Resonance Imaging Data From Clinical Routine
+2026_Pal_Uncertainty-aware-multi,2026,Uncertainty-aware multi-class brain tumor segmentation using Bayesian U-Net variants
+2025_Haider_Interpretable-Deep-Learning,2025,Interpretable Deep Learning Framework for Brain Tumor Classification and Segmentation Using Multi-Stage CNN Models
+2026_Akanuma_Evaluation-image-quality,2026,Evaluation of the image quality index with MRI motion artifacts on tumor segmentation using deep learning
+2023_Hu_Mixture-calibrated-networks,2023,Mixture of calibrated networks for domain generalization in brain tumor segmentation
+2026_Temtam_Adult-pediatric-domain,2026,Adult-to-pediatric domain shift in brain tumor segmentation using multiresolution fractal deep neural networks
+2022_Zhang_PixelSeg-Pixel-Pixel,2022,PixelSeg: Pixel-by-Pixel Stochastic Semantic Segmentation for Ambiguous Medical Images
+2026_Kuang_Light-Ultra-Lightweight,2026,Uni-Light: An Ultra-Lightweight Framework via Uncertainty-Aware Knowledge Distillation for Brain Tumour Segmentation
+2023_Lee_RobustSsF-Robust-Missing,2023,RobustSsF: Robust Missing Modality Brain Tumor Segmentation with Self-supervised Learning-Based Scenario-Specific Fusion
+2019_Kuzina_Bayesian-Generative-Models,2019,Bayesian Generative Models for Knowledge Transfer in MRI Semantic Segmentation Problems
+2020_Zaharchuk_Fellow-Combining-Domain,2020,Fellow in a Box: Combining AI and Domain Knowledge with Bayesian Networks for Differential Diagnosis in Neuroimaging.
+2024_Upadhyay_Deep-Neural-Networks,2024,Deep Neural Networks in Neuroimaging: A U-Net Model for Precise Brain Tumor Detection
+2023_Liu_M3AE-Multimodal-Representation,2023,M3AE: Multimodal Representation Learning for Brain Tumor Segmentation with Missing Modalities
+2025_Liu_Federated-modality-specific,2025,Federated modality-specific encoders and partially personalized fusion decoder for multimodal brain tumor segmentation
+2026_Guo_AMGFormer-Adaptive-Multi,2026,AMGFormer: Adaptive Multi-Granular Transformer for Brain Tumor Segmentation with Missing Modalities
+2022_Yang_Quantifying-Uncertainty-Multi,2022,Quantifying U-Net Uncertainty in Multi-Parametric MRI-based Glioma Segmentation by Spherical Image Projection
+2024_Ye_Optimizing-topology-convolutional,2024,Optimizing the topology of convolutional neural network (CNN) and artificial neural network (ANN) for brain tumor diagnosis (BTD) through MRIs
+2025_Li_Disentangled-Contrastive-Learning,2025,DC-Seg: Disentangled Contrastive Learning for Brain Tumor Segmentation with Missing Modalities
+2018_Gholami_Novel-Domain-Adaptation,2018,A Novel Domain Adaptation Framework for Medical Image Segmentation

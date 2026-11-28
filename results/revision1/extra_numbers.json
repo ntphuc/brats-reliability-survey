@@ -1,0 +1,42 @@
+{
+ "tent_val_bias-0.6_tent_lr1e-3": 0.8754,
+ "tent_val_bias-0.6_tent_lr1e-4": 0.8817,
+ "tent_val_none_tent_lr1e-3": 0.9362,
+ "tent_val_none_tent_lr1e-4": 0.9385,
+ "men_seg_s42_frac_WT_dice_lt_0.5": 0.35,
+ "men_seg_s42_mean_u_WT_failed_(Dice<0.8)": 2.247,
+ "men_seg_s42_mean_u_WT_ok": 2.443,
+ "ped_median_voxels_l1": 30433,
+ "ped_median_voxels_l2": 2,
+ "ped_median_voxels_l3": 3757,
+ "men_median_voxels_l1": 0.0,
+ "men_median_voxels_l2": 0.0,
+ "men_median_voxels_l3": 6553.0,
+ "fitted_temperatures": {
+  "seg_s1234.json": {
+   "WT": 2.2449240684509277,
+   "TC": 2.1189262866973877,
+   "ET": 2.2449240684509277
+  },
+  "seg_s2026.json": {
+   "WT": 2.2449240684509277,
+   "TC": 2.0,
+   "ET": 2.2449240684509277
+  },
+  "seg_s3407.json": {
+   "WT": 2.2449240684509277,
+   "TC": 2.0,
+   "ET": 2.2449240684509277
+  },
+  "seg_s42.json": {
+   "WT": 2.2449240684509277,
+   "TC": 2.1189262866973877,
+   "ET": 2.2449240684509277
+  },
+  "seg_s777.json": {
+   "WT": 2.2449240684509277,
+   "TC": 2.1189262866973877,
+   "ET": 2.2449240684509277
+  }
+ }
+}

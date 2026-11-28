@@ -1,0 +1,53 @@
+{
+  "identified": 3078,
+  "screened_ta": 3078,
+  "excluded_ta:foundational_background": 31,
+  "excluded_ta:out_of_period": 1,
+  "excluded_ta:not_mri": 251,
+  "excluded_ta:no_reliability_focus": 1348,
+  "screen_src:abstract": 519,
+  "excluded_ta:not_segmentation": 344,
+  "screen_src:title_only": 53,
+  "excluded_ta:no_reliability_focus(title_only)": 268,
+  "excluded_ta:not_segmentation(title_only)": 95,
+  "screen_src:pdf_first_page": 5,
+  "excluded_ta:out_of_period(title_only)": 2,
+  "excluded_ta:not_brain_tumour(title_only)": 152,
+  "excluded_ta:not_brain_tumour": 9,
+  "included_ta": 577,
+  "included_ta_primary": 537,
+  "surveys": 40,
+  "fulltext_available": 198,
+  "fulltext_not_available": 379,
+  "excluded_ft:domain_not_central": 9,
+  "included_ft": 189
+}
+primary=537
+A6 Missing-modality architectures     n_ta= 158 n_ft=  65 share=0.294 growth=1.45 irr=1.016 [0.89,1.16] first=2016
+T3 Domain generalisation / adaptation n_ta=  59 n_ft=  27 share=0.110 growth=1.23 irr=1.082 [0.954,1.227] first=2018
+T2 Uncertainty-guided learning        n_ta=  40 n_ft=  25 share=0.074 growth=0.94 irr=1.068 [0.854,1.336] first=2018
+A7 Shape / topology priors            n_ta=  37 n_ft=  10 share=0.069 growth=2.47 irr=1.264 [0.869,1.839] first=2015
+E4 Fairness / subgroups               n_ta=  36 n_ft=  24 share=0.067 growth=3.36 irr=1.119 [0.883,1.419] first=2019
+T5 Modality dropout / distillation    n_ta=  35 n_ft=  29 share=0.065 growth=4.94 irr=1.15 [0.921,1.435] first=2021
+D3 Missing-modality synthesis         n_ta=  33 n_ft=  36 share=0.061 growth=0.84 irr=0.937 [0.752,1.167] first=2019
+A2 MC Dropout                         n_ta=  31 n_ft=  28 share=0.058 growth=0.9 irr=1.091 [0.878,1.357] first=2018
+A3 Ensembles                          n_ta=  26 n_ft=  29 share=0.048 growth=0.51 irr=0.924 [0.788,1.082] first=2018
+E1 Foundation models (SAM)            n_ta=  26 n_ft=  12 share=0.048 growth=65.84 irr=1.694 [1.19,2.41] first=2024
+I5 Failure detection / QC / OOD       n_ta=  22 n_ft=  16 share=0.041 growth=1.07 irr=1.075 [0.876,1.318] first=2021
+T4 Adversarial training               n_ta=  21 n_ft=  12 share=0.039 growth=0.15 irr=0.716 [0.566,0.907] first=2017
+D2 Harmonisation                      n_ta=  19 n_ft=   9 share=0.035 growth=1.65 irr=1.113 [0.885,1.401] first=2020
+D4 Label noise / multi-rater          n_ta=  19 n_ft=  13 share=0.035 growth=0.4 irr=0.865 [0.722,1.037] first=2016
+I1 Test-time augmentation             n_ta=  19 n_ft=  20 share=0.035 growth=0.55 irr=0.886 [0.741,1.06] first=2018
+I7 Human-in-the-loop                  n_ta=  19 n_ft=   6 share=0.035 growth=0.76 irr=0.944 [0.763,1.169] first=2017
+A1 Bayesian NN                        n_ta=  13 n_ft=  16 share=0.024 growth=0.28 irr=0.829 [0.673,1.02] first=2018
+A4 Evidential                         n_ta=  12 n_ft=   5 share=0.022 growth=0.45 irr=0.88 [0.667,1.162] first=2019
+I6 Post-processing                    n_ta=  12 n_ft=  21 share=0.022 growth=30.93 irr=1.338 [0.919,1.948] first=2023
+E3 Vision-language                    n_ta=  12 n_ft=   6 share=0.022 growth=30.93 irr=2.802 [1.173,6.689] first=2025
+T6 Federated learning                 n_ta=  10 n_ft=   5 share=0.019 growth=2.62 irr=1.23 [0.854,1.77] first=2022
+E2 Diffusion segmentation             n_ta=   9 n_ft=   7 share=0.017 growth=23.44 irr=1.173 [0.777,1.773] first=2023
+I3 Test-time adaptation               n_ta=   8 n_ft=   4 share=0.015 growth=20.95 irr=2.079 [0.928,4.66] first=2025
+I2 Post-hoc calibration               n_ta=   5 n_ft=   5 share=0.009 growth=13.47 irr=2.436 [0.738,8.04] first=2025
+I4 Conformal prediction               n_ta=   4 n_ft=   2 share=0.007 growth=0.95 irr=None [None,None] first=2019
+D1 Robustness augmentation            n_ta=   3 n_ft=   1 share=0.006 growth=8.48 irr=None [None,None] first=2024
+A5 Generative multi-hypothesis        n_ta=   2 n_ft=   7 share=0.004 growth=0.39 irr=None [None,None] first=2020
+T1 Calibration losses                 n_ta=   2 n_ft=   2 share=0.004 growth=5.99 irr=None [None,None] first=2023
