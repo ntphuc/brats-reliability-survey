@@ -4,9 +4,6 @@
   "description": "Code, screening catalogue, coding outputs and per-case benchmark results for the paper 'Enhancing the reliability of brain tumour segmentation in MRI: a systematic survey of methods, trends, and an empirical benchmark on BraTS'. No imaging data, abstracts or full texts are included.",
   "creators": [
     {"name": "Nguyen, Thien Phuc", "orcid": "0009-0001-5608-3760", "affiliation": "University of Information Technology, Vietnam National University, Ho Chi Minh City"},
-    {"name": "Phan, Nguyen Vu", "affiliation": "FPT University, Quy Nhon"},
-    {"name": "Nguyen, Van Vinh", "affiliation": "FPT University, Quy Nhon"},
-    {"name": "Nguyen, Quang Duy", "affiliation": "FPT University, Quy Nhon"},
     {"name": "Nguyen, Kiet Van", "orcid": "0000-0002-8456-2742", "affiliation": "University of Information Technology, Vietnam National University, Ho Chi Minh City"},
     {"name": "Ha, Minh Tan", "orcid": "0009-0002-7490-3926", "affiliation": "University of Information Technology, Vietnam National University, Ho Chi Minh City"}
   ],
