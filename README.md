@@ -23,7 +23,7 @@ Code and data for the paper:
 
 - **Imaging data.** This repository contains **no images**. BraTS 2023 data (adult glioma, paediatric and meningioma training cohorts) must be obtained from the challenge organisers through Synapse, under their data-use terms.
 - **Literature.** Abstracts and full texts are **not redistributed**, because their copyright belongs to the publishers. Every record carries a DOI or arXiv/Semantic Scholar identifier, and `harvest.ps1` re-fetches the metadata.
-- **Model weights.** Trained weights for all benchmarked models (about 3 GB) are released as a separate archive in the Zenodo record of this repository.
+- **Model weights.** Trained weights for all 23 benchmarked models (`best.pt`, 2.1 GB) and the final-epoch checkpoints used for the conformal analyses (`last.pt`, 1.2 GB) are on Zenodo: https://doi.org/10.5281/zenodo.24688145
 
 ## Reproducing
 
